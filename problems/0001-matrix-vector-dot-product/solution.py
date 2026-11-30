@@ -6,12 +6,10 @@ def matrix_dot_vector(a: list[list[int|float]], b: list[int|float]) -> list[int|
 
     a = np.array(a)
     b = np.array(b)
+    
     if len(a) != len(b):
         return -1
     else:
-        ans = 0
         for i in range(len(a)):
-
-            ans = a[i] @ b
-            sc.append(ans)
+            sc.append(a[i] @ b)
         return sc
