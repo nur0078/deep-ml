@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:46:52.886Z",
+  "generated_at": "2026-11-30T23:47:52.051Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -34,7 +34,7 @@
       "url": "https://www.deep-ml.com/problems/8",
       "path": "problems/0008-calculate-2x2-matrix-inverse",
       "first_solved_at": "2026-10-29T01:12:31.753Z",
-      "last_pushed_at": "2026-10-29T02:11:41.428Z",
+      "last_pushed_at": "2026-11-30T23:47:51.373Z",
       "language": "python",
       "lines": 11
     },
